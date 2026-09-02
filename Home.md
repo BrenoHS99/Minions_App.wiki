@@ -6,3 +6,4 @@
 
 - ### [Filme Minions](https://github.com/BrenoHS99/Minions_App/wiki/Filme-Minions)
 ### Aplicativo
+- ### [Página Inicial](https://github.com/BrenoHS99/Minions_App/wiki/Pagina-Inicial)
