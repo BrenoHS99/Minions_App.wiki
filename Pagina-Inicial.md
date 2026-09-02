@@ -3,4 +3,4 @@
 <img width="325" height="450" alt="image" src="https://github.com/user-attachments/assets/367e68cc-859f-4103-8f73-ac1485a6eae2" />
 
 ## Descrição
-Essa página tem a principal finalidade de dar a possibilidade para o usuário navegar entre as demais páginas do aplicativo, utilizando de imagens e textos intuitivos para melhor acessibilidade.
+Essa página possui a principal finalidade de dar a possibilidade para o usuário navegar entre as demais páginas do aplicativo, utilizando de imagens e textos intuitivos para melhor acessibilidade.
