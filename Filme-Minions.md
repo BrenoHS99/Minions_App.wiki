@@ -7,3 +7,4 @@
 ## Dados estatísticos
 - **Data de Lançamento:** 10/07/2015
 - **Duração do filme:** 1:30:55
+- **Produtoras:** *Illumination Entertainment, Universal Pictures, Illumination Studios Paris*
