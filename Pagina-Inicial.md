@@ -3,4 +3,16 @@
 <img width="325" height="450" alt="image" src="https://github.com/user-attachments/assets/367e68cc-859f-4103-8f73-ac1485a6eae2" />
 
 ## Descrição
-Essa página possui a principal finalidade de dar a possibilidade para o usuário navegar entre as demais páginas do aplicativo, utilizando de imagens e textos intuitivos para melhor acessibilidade.
+Essa página possui a principal finalidade de permitir o usuário de navegar entre as demais páginas do aplicativo, utilizando de imagens e textos intuitivos para melhor acessibilidade.
+
+## Widgets
+### Primeira imagem
+- Será utilizado o *SingleChildScrollView* junto do *Column* para fazer com que o conteúdo continue abaixo da tela estática.
+- Para cada imagem será utilizado o **Image**.
+- Para a caixa de texto com o símbolo em forma de G será utilizado dois *Container*s, na qual o primeiro contém o texto e o segundo contém o símbolo.
+### Segunda imagem
+- Para o texto "Páginas" será utilizado o widget *Text*.
+- Para a caixa de fundo abaixo de "Páginas" será utilizado um *Container* amarelo.
+- Para as imagens serem possível arrastar para o lado será utilizado o *CarouselView*.
+- Para acrescentar a função de clicar nas imagens será utilizado o widget *InkWell* para detectar o clique.
+- O rodapé da página irá ser feito utilizando de *Text* e *Container*.
