@@ -3,3 +3,5 @@
 *Minions App* é um aplicativo com informações e dados estatísticos sobre o filme **Minions** (2015), além de curiosidades e até um resumo sobre o filme.
 
 ## Sumário
+
+- [Filme Minions](https://github.com/BrenoHS99/Minions_App/wiki/Filme-Minions)
