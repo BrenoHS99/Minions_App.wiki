@@ -11,7 +11,7 @@ Essa página possui a finalidade de mostrar quais foram as pessoas que trabalhar
 - Para o símbolo de casa, será utilizado o *IconButton* para poder adicionar a função de retornar à página inicial do aplicativo.
 - Será utilizado o *Container* para o fundo de cada cartão do elenco.
 - Será utilizado o *Text* junto do *Container*.
-- Para deixar os cartões em forma de grade será utilizado o widget *GridView*
+- Para deixar os cartões em forma de grade será utilizado o widget *GridView*.
 
 ## Classes e JSON
-Será criada uma classe *CastCard* para facilitar a forma de instanciar os cartões do elenco, será utilizado um arquivo ***JSON*** para facilitar a criação da lista.
+Será criada uma classe *CastCard* para facilitar a forma de instanciar os cartões do elenco. A classe *CastCard* irá possuir os atributos *Name* (que definirá o nome de cada pessoa do elenco) e *Function* (que definirá a função de cada um). Além disso, será utilizado um arquivo ***JSON*** para facilitar a criação da lista.
