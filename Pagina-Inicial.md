@@ -17,4 +17,4 @@ Essa página possui a principal finalidade de permitir o usuário de navegar ent
 - Para a caixa de fundo abaixo de "Páginas" será utilizado um *Container* amarelo.
 - Para as imagens serem possível arrastar para o lado será utilizado o *CarouselView*.
 - Para acrescentar a função de clicar nas imagens será utilizado o widget *InkWell* para detectar o clique.
-- O rodapé da página irá ser feito utilizando de uma imagem apenas.
+- O rodapé da página irá ser feito utilizando de uma imagem apenas com o widget *Image*.
