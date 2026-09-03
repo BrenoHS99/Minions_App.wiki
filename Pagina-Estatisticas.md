@@ -11,4 +11,4 @@ Essa página possui a finalidade de apresentar dados estatísticos mais precisos
 - Para o símbolo de casa, será utilizado o *IconButton* para poder adicionar a função de retornar à página inicial do aplicativo.
 - Será utilizado o *Row* para deixar os itens principais (capa do filme e texto à direita) um ao lado do outro.
 - Para cada texto presente será utilizado o *Text*.
-- Para deixar as bananas de avaliação será utilizado um *Row* que deixa as 5 bananas uma do lado da outra.
+- Para deixar as bananas de avaliação um ao lado da outra será utilizado um *Row*.
