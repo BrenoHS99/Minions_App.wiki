@@ -6,13 +6,8 @@
 Essa página possui a finalidade de contar o contexto da história em que se passa o filme **Minions**. Também possuindo algumas imagens para evitar que o texto se pareça vazio porém de quantidade equilibrada para não desviar o foco do usuário.
 
 ## Widgets
-### Primeira imagem
 - Será utilizado o *SingleChildScrollView* junto do *Column* para fazer com que o conteúdo continue abaixo da tela estática.
-- Para cada imagem será utilizado o **Image**.
-- Para a caixa de texto com o símbolo em forma de G será utilizado dois *Container*s, na qual o primeiro contém o texto e o segundo contém o símbolo.
-### Segunda imagem
-- Para o texto "Páginas" será utilizado o widget *Text*.
-- Para a caixa de fundo abaixo de "Páginas" será utilizado um *Container* amarelo.
-- Para as imagens serem possível arrastar para o lado será utilizado o *CarouselView*.
-- Para acrescentar a função de clicar nas imagens será utilizado o widget *InkWell* para detectar o clique.
-- O rodapé da página irá ser feito utilizando de *Text* e *Container*.
+- Para cada imagem será utilizado o *Image*.
+- Será utilizado a *AppBar* para fazer a barra superior do aplicativo.
+- Será utilizado o *Text* para o texto do enredo inteiro.
+- Para o símbolo de casa, será utilizado o *IconButton* para poder adicionar a função de retornar à página inicial do aplicativo.
