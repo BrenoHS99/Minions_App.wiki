@@ -13,4 +13,4 @@ Essa página possui a finalidade de apresentar algumas curiosidades sobre o film
 - Será utilizado o *Text* dentro dos *Container*s para o título e o conteúdo das caixas.
 
 ## Classes e JSON
-Será criada uma classe *CuriosityBox* que facilita a forma de instanciar as caixas de texto sobre as curiosidades, além disso, será criado um arquivo ***JSON*** para ajudar na forma de criação da lista de curiosidades.
+Será criada uma classe *CuriosityBox* que facilita a forma de instanciar as caixas de texto sobre as curiosidades. Essa classe terá os atributos *CuriosityTitle* e *CuriosityText* que facilitam na hora de configurar os objetos instanciados. Além disso, será criado um arquivo ***JSON*** para ajudar na forma de criação da lista de curiosidades.
