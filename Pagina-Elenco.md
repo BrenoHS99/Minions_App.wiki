@@ -12,11 +12,12 @@ Essa página possui a finalidade de mostrar quais foram as pessoas que trabalhar
 - Será utilizado o *Container* para o fundo de cada cartão do elenco.
 - Será utilizado o *Text* junto do *Container*.
 - Para deixar os cartões em forma de grade será utilizado o widget *GridView*.
+- Cada cartão dos artistas terão o widget *InkWell* que irá detectar o clique do usuário para redirecioná-lo para a página oficial deles.
 
 ## Classes e JSON
-Será criada uma classe *CastCard* para facilitar a forma de instanciar os cartões do elenco. A classe *CastCard* irá possuir os atributos *CastName* (que definirá o nome de cada pessoa do elenco) e *CastFunction* (que definirá a função de cada um). Além disso, será utilizado um arquivo ***JSON*** para facilitar a criação da lista.
+Será criada uma classe *CastCard* para facilitar a forma de instanciar os cartões do elenco. A classe *CastCard* irá possuir os atributos *CastName* (que definirá o nome de cada pessoa do elenco), *CastFunction* (que definirá a função de cada um) e *CastLink* (que será um link que redireciona para o site oficial do artista). Além disso, será utilizado um arquivo ***JSON*** para facilitar a criação da lista.
 
 ### Estrutura do JSON
 ```json
-{"CastName":"<nome>","CastFunction":"<funcao>"}
+{"CastName":"<nome>","CastFunction":"<funcao>","CastLink":"<link>"}
 ```
