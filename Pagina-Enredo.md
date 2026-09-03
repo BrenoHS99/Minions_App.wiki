@@ -9,5 +9,5 @@ Essa página possui a finalidade de contar o contexto da história em que se pas
 - Será utilizado o *SingleChildScrollView* junto do *Column* para fazer com que o conteúdo continue abaixo da tela estática.
 - Para cada imagem será utilizado o *Image*.
 - Será utilizado a *AppBar* para fazer a barra superior do aplicativo.
-- Será utilizado o *Text* para o texto do enredo inteiro.
 - Para o símbolo de casa, será utilizado o *IconButton* para poder adicionar a função de retornar à página inicial do aplicativo.
+- Será utilizado o *Text* para o texto do enredo inteiro.
