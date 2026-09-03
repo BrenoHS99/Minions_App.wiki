@@ -9,7 +9,7 @@ Essa página possui a finalidade de apresentar algumas curiosidades sobre o film
 - Para cada imagem será utilizado o *Image*.
 - Será utilizado a *AppBar* para fazer a barra superior do aplicativo.
 - Para o símbolo de casa, será utilizado o *IconButton* para poder adicionar a função de retornar à página inicial do aplicativo.
-- Será utilizado 2 *Container*s, um para a parte de cima da caixa e outro para a parte do texto de fato.
+- Serão utilizados 2 *Container*s, um para a parte de cima da caixa e outro para a parte do texto de fato.
 - Será utilizado o *Text* dentro dos *Container*s para o título e o conteúdo das caixas.
 
 ## Classes e JSON
