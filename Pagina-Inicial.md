@@ -9,7 +9,7 @@ Essa página possui a principal finalidade de permitir o usuário de navegar ent
 ### Primeira imagem
 - Será utilizado o *SingleChildScrollView* junto do *Column* para fazer com que o conteúdo continue abaixo da tela estática.
 - Será utilizado a *AppBar* para fazer a barra superior do aplicativo.
-- Para cada imagem será utilizado o **Image**.
+- Para cada imagem será utilizado o *Image*.
 - Para a caixa de texto com o símbolo em forma de G será utilizado dois *Container*s, na qual o primeiro contém o texto e o segundo contém o símbolo.
 ### Segunda imagem
 - Para o texto "Páginas" será utilizado o widget *Text*.
