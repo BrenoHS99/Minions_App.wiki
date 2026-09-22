@@ -12,4 +12,4 @@
 - ### [Curiosidades](https://github.com/BrenoHS99/Minions_App/wiki/Pagina-Curiosidades)
 - ### [Elenco](https://github.com/BrenoHS99/Minions_App/wiki/Pagina-Elenco)
 ### Aplicativo Funcionando
-- ### [Aplicativo](https://github.com/BrenoHS99/Minions_App/wiki/Pagina-Elenco)
+- ### [Aplicativo](https://github.com/BrenoHS99/Minions_App/wiki/Aplicativo)
