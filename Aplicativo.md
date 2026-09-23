@@ -30,9 +30,4 @@ A tela de Curiosidades apresenta informações adicionais sobre o filme em caixa
 ### Descrição
 A tela de Estatísticas apresenta informações gerais sobre o filme, como dados principais, avaliação média e nota do IMDb. As informações são carregadas através de um arquivo JSON. A avaliação é representada visualmente por bananas e também é disponibilizado um botão que direciona para o site oficial do filme.
 
-
-
-
-
-
-
+## Navegação do aplicativo
